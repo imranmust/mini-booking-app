@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "customer_name": "John Doe",
+    "yacht_name": "Ocean Breeze",
+    "start_date": "2024-02-15",
+    "end_date": "2024-02-20",
+    "price": 2500
+  },
+  {
+    "id": 2,
+    "customer_name": "Jane Smith",
+    "yacht_name": "Sea Explorer",
+    "start_date": "2024-03-01",
+    "end_date": "2024-03-05",
+    "price": 3200
+  },
+  {
+    "id": 3,
+    "customer_name": "Muhammad Shoaib",
+    "yacht_name": "New Customer",
+    "start_date": "2025-10-11",
+    "end_date": "2025-10-12",
+    "price": 250
+  },
+  {
+    "id": 4,
+    "customer_name": "Muhammad Shoaib",
+    "yacht_name": "New Customer",
+    "start_date": "2025-10-11",
+    "end_date": "2025-10-14",
+    "price": 250
+  },
+  {
+    "id": 5,
+    "customer_name": "Imran Sikandar",
+    "yacht_name": "Test",
+    "start_date": "2025-10-13",
+    "end_date": "2025-10-14",
+    "price": 250
+  }
+]
